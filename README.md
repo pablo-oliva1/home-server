@@ -1,5 +1,8 @@
 # home-server
 
+>[! Note]
+> Dic. 2026: Se abandona el proyecto
+
 ## Descripción del proyecto y objetivo
 
 El objetivo del proyecto es crear un pequeño servidor doméstico de almacenamiento utilizando un portátil obsoleto y dos discos HDD. 
